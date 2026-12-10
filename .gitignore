@@ -1,0 +1,47 @@
+# Unity generated folders (keep builds/ios tracked for Unity Personal Codemagic Xcode workflow)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/*
+!/[Bb]uilds/ios/
+/[Bb]uilds/ios/Pods/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/MemoryCaptures/
+/Recordings/
+
+# Asset meta data should only be ignored when the corresponding asset is also ignored
+!/[Aa]ssets/**/*.meta
+
+# IDE & OS files
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.DS_Store
+Thumbs.db
+
+# Crashlytics / build artifacts
+sysinfo.txt
+*.apk
+*.aab
+*.ipa
+*.unitypackage
+*.app

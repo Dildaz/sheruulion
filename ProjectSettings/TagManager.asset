@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Action
+  - AutoCrouch
+  - Ragdoll
+  - Ignore Ragdoll
+  - Boss
+  - Enemy
+  - CompanionAI
+  - Weapon
+  - LookAt
+  - Dirt
+  - Wood
+  - Metal
+  - Concrete
+  - Glass
+  - Water
+  - LadderTrigger
+  - ExitWater
+  - Barrel
+  - FreeClimb
+  - ClimbDirection
+  - Zipline
+  - PlayerUI
+  - Collectable
+  - CoverPoint
+  - Interactable
+  - AIAction
+  - breakable
+  - meat
+  - metal
+  - concrete
+  - dirt
+  - Projectile
+  - Flamer
+  - Grass
+  - PPaint
+  - FlameThrow
+  - WallRun
+  - Bullet
+  - Particle
+  - Flare
+  - Boat
+  - Hurdle
+  - Effects
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ramps
+  - Water
+  - UI
+  - Heli
+  - Props
+  - Player
+  - Enemy
+  - CompanionAI
+  - Triggers
+  - StopMove
+  - RCC
+  - HeadTrack
+  - BodyPart
+  - BlockAIRayCast
+  - BoatPlane
+  - Boat
+  - RCC_WheelCollider
+  - RCC_DetachablePart
+  - RCC_Trailer
+  - RCC_Crasher
+  - RTC_TrafficVehicle
+  - RTC_TrafficLight
+  - RTC_Ground
+  - Flammable
+  - Grass
+  - Bike
+  - Door
+  - Vehicle
+  - PostProcess
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: UI
+    uniqueID: 1421740279
+    locked: 0
