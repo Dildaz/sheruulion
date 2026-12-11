@@ -1,0 +1,25 @@
+source 'https://cdn.cocoapods.org/'
+platform :ios, '15.0'
+
+target 'UnityFramework' do
+  use_frameworks!
+  pod 'Google-Mobile-Ads-SDK', '~> 11.13'
+  pod 'GoogleUserMessagingPlatform', '~> 2.7'
+end
+
+target 'Unity-iPhone' do
+  use_frameworks!
+  inherit! :search_paths
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |t|
+    t.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+      config.build_settings['ENABLE_BITCODE'] = 'NO'
+      if t.respond_to?(:product_type) && t.product_type == 'com.apple.product-type.bundle'
+        config.build_settings['CODE_SIGNING_ALLOWED'] = 'NO'
+      end
+    end
+  end
+end
